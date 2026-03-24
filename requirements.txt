@@ -1,0 +1,8 @@
+# --- Tầng Thu thập (Data Generators) ---
+kafka-python
+numpy
+pandas
+
+# --- Tầng Xử lý (Streaming Pipeline - Chạy Local) ---
+pyspark==3.5.1
+delta-spark==3.1.0
